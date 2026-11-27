@@ -37,8 +37,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/REDX-CORPORATION"><img src="https://img.shields.io/badge/Github-RED--X--CORP-0099f2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://github.com/mohtasimjitu"><img src="https://img.shields.io/badge/Github-mohtasimjitu-0099f2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://github.com/REDX-CORPORATION"><img src="https://img.shields.io/badge/Github-RED--X--CORP-0099f2?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/mohtasimjitu"><img src="https://img.shields.io/badge/Github-mohtasimjitu-0099f2?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ## Skills & Tools
@@ -53,7 +53,7 @@
   <img src="https://github.com/mohtasimjitu/mohtasimjitu/blob/adec533e5640dd4b1fd3c623d5216ae2d49a710d/AL5ICI.gif" alt="Anime GIF" width="600"/>
 </p>
 
-- Favorite Games: FF, PUBG, BLASPHEMOUS, VALORANT, 
+- Favorite Games: FF, PUBG, BLASPHEMOUS, VALORANT, PES etc
 - Favorite Music: Lo-fi & Anime OSTs  
 - Favorite Anime: Attack on Titan, One Piece, Naruto, Death Note and Redo of healer💀  
 - Hobbies: Photography, Reading tech blogs & exploring new programming languages
