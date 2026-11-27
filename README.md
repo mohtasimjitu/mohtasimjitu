@@ -28,16 +28,17 @@
 
 ## STATS
 <p align="center">
-  *Stats below reflect the activity of RED-X CORPORATION repositories on GitHub.*  
+  *Stats below reflect the activity of mohtasimjitu & RED-X CORPORATION repositories on GitHub.*  
 </p>
 
 <p align="center">
-  <img src="https://github-readme-redx.vercel.app/api/repos.svg" alt="RED-X Repo Stats" height="160"/>
-  <img src="https://github-readme-redx.vercel.app/api/languages.svg" alt="RED-X Language Stats" height="160"/>
+   <img src="https://github-stats-mauve-mu.vercel.app/api/languages.svg" alt="Languages Stats" />
+   <img src="https://github-stats-mauve-mu.vercel.app/api/repos.svg" alt="Realtime Repo Stats" />
 </p>
 
 <p align="center">
   <a href="https://github.com/REDX-CORPORATION"><img src="https://img.shields.io/badge/Github-RED--X--CORP-0099f2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://github.com/mohtasimjitu"><img src="https://img.shields.io/badge/Github-mohtasimjitu-0099f2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 </p>
 
 ## Skills & Tools
@@ -67,3 +68,8 @@
   <a href="http://guns.lol/mohtasimjitu"><img src="https://img.shields.io/badge/Portfolio-guns.lol-0099f2?style=for-the-badge" /></a>
 </p>
 
+## Contribution Calendar  
+
+<p align="center">
+  <img alt="Contribution graph" src="https://github-stats-mauve-mu.vercel.app/api/contributions.svg" />
+</p>
